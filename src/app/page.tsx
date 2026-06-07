@@ -37,6 +37,19 @@ const PROJECTS: Project[] = [
     links: [{ label: "라이브 보기", href: "https://toolbox-kr.com" }],
   },
   {
+    name: "LoopStudio AI",
+    tagline: "병원 카톡 문의 응대를 AI가 24시간 대신 — 라이브 운영 중인 의료 챗봇 SaaS",
+    role: "기획 · 개발 · 운영",
+    stack: ["Anthropic SDK", "Node.js", "카카오 비즈니스 채널", "Netlify"],
+    highlights: [
+      "강남 피부과 대상 24시간 카톡 상담 자동화 — 새벽·주말 인입 모두 AI가 1차 응대",
+      "버튼식 FAQ가 아닌 맥락 기반 자연어 응답 (Claude 호출 + 도메인 프롬프트 튜닝)",
+      "의료 안전 가드레일: 진단 / 추측 금지 + 예약·상담 필요 시 직원 채널로 자동 핸드오프",
+    ],
+    live: "https://loopstudio-ai.netlify.app/",
+    links: [{ label: "라이브 보기", href: "https://loopstudio-ai.netlify.app/" }],
+  },
+  {
     name: "꼬리웃",
     tagline: "반려동물 보호자를 위한 위치 기반 SNS 커뮤니티",
     role: "기획 · 풀스택 개발",
