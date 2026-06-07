@@ -92,10 +92,10 @@ export default function Home() {
         </p>
         <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm">
           <a
-            href="mailto:jongwon@ivynet.co.kr"
+            href="mailto:com951016@naver.com"
             className="text-zinc-900 underline-offset-4 hover:underline"
           >
-            jongwon@ivynet.co.kr
+            com951016@naver.com
           </a>
           <a
             href="https://github.com/loopstudio1016"
@@ -226,10 +226,10 @@ export default function Home() {
         </p>
         <div className="mt-3 flex flex-wrap gap-x-6 gap-y-2 text-base">
           <a
-            href="mailto:jongwon@ivynet.co.kr"
+            href="mailto:com951016@naver.com"
             className="font-medium text-zinc-900 underline-offset-4 hover:underline"
           >
-            jongwon@ivynet.co.kr
+            com951016@naver.com
           </a>
           <a
             href="https://github.com/loopstudio1016"
